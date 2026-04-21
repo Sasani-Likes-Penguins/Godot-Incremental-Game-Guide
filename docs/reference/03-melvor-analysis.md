@@ -8,10 +8,10 @@ dungeons, and offline progression, so those mechanics can be replicated in a new
 ## 3.1 Melvor Idle at a Glance
 
 Melvor Idle is described as "a feature-rich, idle/incremental game combining a distinctly
-familiar feel with a fresh gameplay experience." ⁽[²⁸](citations.md#28)⁾ It is heavily inspired by
+familiar feel with a fresh gameplay experience."⁽[²⁸](citations.md#28)⁾ It is heavily inspired by
 RuneScape but reimagined as a single-player idle RPG.
 
-Key figures ⁽[²²](citations.md#22)⁾:
+Key figures⁽[²²](citations.md#22)⁾:
 
 - 29 skills total (9 combat, 20 non-combat) in the full game
 - Each skill reaches **level 120** (104,273,167 total XP at max)
@@ -23,7 +23,7 @@ Key figures ⁽[²²](citations.md#22)⁾:
 
 ## 3.2 The Two Skill Tracks
 
-Every non-combat skill in Melvor has two parallel progression tracks. ⁽[²³](citations.md#23)⁾
+Every non-combat skill in Melvor has two parallel progression tracks.⁽[²³](citations.md#23)⁾
 
 ### Track 1: Skill XP and Skill Level
 
@@ -33,7 +33,7 @@ Every non-combat skill in Melvor has two parallel progression tracks. ⁽[²³](
 
 ### Track 2: Mastery (per-item)
 
-- Each individual item within a skill has its own mastery level from 0 to 99 ⁽[²³](citations.md#23)⁾
+- Each individual item within a skill has its own mastery level from 0 to 99⁽[²³](citations.md#23)⁾
 - In Woodcutting, Oak Trees have their own mastery separate from Maple Trees
 - Mastery level on an item gives that specific item bonuses:
   - Reduced action time
@@ -45,7 +45,7 @@ meaningfully progress by raising mastery on every tree type.
 
 ### Mastery Pool
 
-There is also a **Mastery Pool** per skill. ⁽[²³](citations.md#23)⁾
+There is also a **Mastery Pool** per skill.⁽[²³](citations.md#23)⁾
 
 - 25% of all mastery XP earned goes into a shared pool for that skill
 - The pool can be spent to level up mastery on any item in the skill
@@ -93,7 +93,7 @@ goals long after hitting level 99 in a skill.
 ## 3.4 Combat System
 
 Combat progression is the spine of Melvor; all other skills ultimately feed into making
-combat more effective. ⁽[²⁵](citations.md#25)⁾ The combat guide states:
+combat more effective.⁽[²⁵](citations.md#25)⁾ The combat guide states:
 
 > "Progression in Melvor Idle primarily revolves around combat; while there is of course
 > progression in all of the non-combat skills, that progression all serves to make you
@@ -112,16 +112,16 @@ combat more effective. ⁽[²⁵](citations.md#25)⁾ The combat guide states:
 | Prayer | Prayer points for temporary combat buffs |
 | Slayer | Unlocks slayer tasks and special areas |
 
-HP XP is gained at 1.3% of damage dealt, regardless of combat style. ⁽[²⁴](citations.md#24)⁾
+HP XP is gained at 1.3% of damage dealt, regardless of combat style ⁽[²⁴](citations.md#24)⁾
 
 ### Combat Level
 
-Players start at combat level 3 and can reach level 126 (or 153 with expansions). ⁽[²⁴](citations.md#24)⁾
+Players start at combat level 3 and can reach level 126 (or 153 with expansions).⁽[²⁴](citations.md#24)⁾
 Combat level is an approximation of overall power, combining all combat skills.
 
 ### Attack Styles
 
-Players choose one of three combat styles per fight. ⁽[²⁴](citations.md#24)⁾
+Players choose one of three combat styles per fight.⁽[²⁴](citations.md#24)⁾
 
 - **Melee:** Uses Attack and Strength; highest single-target damage
 - **Ranged:** Uses Ranged skill; requires arrows or ammo
@@ -129,7 +129,7 @@ Players choose one of three combat styles per fight. ⁽[²⁴](citations.md#24)
 
 ### Auto-Combat Mechanics
 
-Combat runs automatically. ⁽[²⁴](citations.md#24)⁾
+Combat runs automatically.⁽[²⁴](citations.md#24)⁾
 
 1. The player selects an area or enemy and clicks Fight.
 2. The attack bar fills up; when full, the player attacks.
@@ -137,21 +137,21 @@ Combat runs automatically. ⁽[²⁴](citations.md#24)⁾
 4. Auto Eat triggers if HP drops below a set threshold (upgradeable).
 5. Combat continues until the enemy dies, the player dies, or the player runs away.
 
-Special attacks are available on high-level weapons with a percent chance to proc. ⁽[²⁴](citations.md#24)⁾
-Critical hits with specific equipment deal 50% bonus damage. ⁽[²⁴](citations.md#24)⁾
+Special attacks are available on high-level weapons with a percent chance to proc.⁽[²⁴](citations.md#24)⁾
+Critical hits with specific equipment deal 50% bonus damage.⁽[²⁴](citations.md#24)⁾
 
 ---
 
 ## 3.5 Dungeon Structure
 
-Dungeons are special combat areas with a fixed enemy sequence and a boss. ⁽[²⁵](citations.md#25)⁾
+Dungeons are special combat areas with a fixed enemy sequence and a boss.⁽[²⁵](citations.md#25)⁾
 
 - All enemies must be defeated in order
 - Food and equipment cannot be changed mid-dungeon (unless an upgrade is purchased)
 - Completion rewards guaranteed drops and dungeon-specific loot
 - Compatible with offline play when set up correctly
 
-Dungeon progression stages ⁽[²⁵](citations.md#25)⁾:
+Dungeon progression stages⁽[²⁵](citations.md#25)⁾:
 
 1. Pre-combat preparation (non-combat skills to approximately level 30)
 2. Early dungeons (combat levels 1-60)
@@ -162,7 +162,7 @@ Dungeon progression stages ⁽[²⁵](citations.md#25)⁾:
 
 ## 3.6 Offline Progression
 
-Melvor's offline system is a simulation-on-return approach. ⁽[²⁶](citations.md#26)⁾
+Melvor's offline system is a simulation-on-return approach.⁽[²⁶](citations.md#26)⁾
 
 > "When the game is closed, a record is taken of which skill was being trained and which
 > action within that skill was being performed. Upon returning, the game will determine
@@ -221,7 +221,7 @@ unmanageable scope for a solo developer.
 
 ## 3.8 Melvor Idle 2 (Reference)
 
-Melvor Idle 2 launched in Early Access in 2025-2026 ⁽[²⁸](citations.md#28)⁾ and adds:
+Melvor Idle 2 launched in Early Access in 2025-2026⁽[²⁸](citations.md#28)⁾ and adds:
 
 - Story-driven quests with quest bosses
 - Day and night cycle with weather
@@ -231,18 +231,6 @@ Melvor Idle 2 launched in Early Access in 2025-2026 ⁽[²⁸](citations.md#28)�
 
 For game design reference, the original Melvor Idle is the cleaner starting point. Its
 systems are fully documented and thoroughly analyzed by the community.
-
----
-
-## Sources
-
-[22] wiki.melvoridle.com/w/Skills - skill count, level caps, XP requirements
-[23] wiki.melvoridle.com/w/Mastery - complete mastery system documentation
-[24] wiki.melvoridle.com/w/Combat - combat mechanics, special attacks, XP rates
-[25] wiki.melvoridle.com/w/Combat_Guide - combat progression stages
-[26] wiki.melvoridle.com/w/Offline_Progression - offline system documentation
-[27] wiki.melvoridle.com/w/What_to_level_first - content gate examples
-[28] store.steampowered.com/app/3218350 - Melvor Idle 2 Steam page
 
 ---
 

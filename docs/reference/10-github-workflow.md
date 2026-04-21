@@ -32,7 +32,7 @@ git config --global user.email "email@example.com"
 
 ## 10.3 The Godot `.gitignore`
 
-This file tells Git which Godot-generated files to ignore. ⁽[⁴³](citations.md#43)⁾ ⁽[⁴⁴](citations.md#44)⁾ ⁽[⁴⁵](citations.md#45)⁾
+This file tells Git which Godot-generated files to ignore.⁽[⁴³](citations.md#43)⁾⁽[⁴⁴](citations.md#44)⁾⁽[⁴⁵](citations.md#45)⁾
 
 Create a file named `.gitignore` in the root of the Godot project folder:
 
@@ -69,7 +69,7 @@ Desktop.ini
 
 The `.godot/` folder contains Godot's imported asset cache. It is regenerated automatically
 when the project is opened, so it should never be committed. Committing it causes conflicts
-and inflates repository size. ⁽[⁴⁴](citations.md#44)⁾ ⁽[⁴⁵](citations.md#45)⁾
+and inflates repository size.⁽[⁴⁴](citations.md#44)⁾⁽[⁴⁵](citations.md#45)⁾
 
 ---
 
@@ -198,7 +198,7 @@ git branch -D feature/prestige-system
 
 ## 10.8 Handling Large Binary Assets
 
-Git LFS (Large File Storage) handles large binary files efficiently. ⁽[⁴³](citations.md#43)⁾
+Git LFS (Large File Storage) handles large binary files efficiently.⁽[⁴³](citations.md#43)⁾
 
 ```bash
 # Install Git LFS
@@ -243,14 +243,6 @@ Godot-Incremental-Game-Guide/    <- GitHub repo root
 ```
 
 Keeping the guide and the game as two separate repositories is also a clean approach.
-
----
-
-## Sources
-
-[43] anchorpoint.app/blog/git-version-control-for-godot - Godot Git setup, LFS
-[44] github.com/github/gitignore/blob/main/Godot.gitignore - official Godot gitignore template
-[45] github.com/godotengine/godot-demo-projects/.gitignore - reference gitignore from Godot team
 
 ---
 

@@ -15,13 +15,13 @@ A Melvor-style idle RPG has dozens of systems that all need to communicate:
 
 Without a clear architecture, the code becomes a tangle where everything calls
 everything and one change breaks something unexpected. This is the classic
-"God Object" problem. ⁽[³¹](citations.md#31)⁾
+"God Object" problem.⁽[³¹](citations.md#31)⁾
 
 ---
 
 ## 4.2 The Service Layer Pattern
 
-Inspired by enterprise software patterns and adapted for Godot ⁽[³⁰](citations.md#30)⁾, the Service Layer
+Inspired by enterprise software patterns and adapted for Godot⁽[³⁰](citations.md#30)⁾, the Service Layer
 uses a single Autoload entry point that owns all game systems as plain class instances:
 
 ```gdscript
@@ -67,7 +67,7 @@ Services.inventory.add_item("logs", 1)
 Services.combat.start_fight("goblin")
 ```
 
-Advantages of this pattern over 12 separate autoloads ⁽[³⁰](citations.md#30)⁾:
+Advantages of this pattern over 12 separate autoloads⁽[³⁰](citations.md#30)⁾:
 
 - No circular dependency problems at startup
 - Initialization order is explicit and predictable
@@ -78,7 +78,7 @@ Advantages of this pattern over 12 separate autoloads ⁽[³⁰](citations.md#30
 
 ## 4.3 The EventBus
 
-The **EventBus** is a central signal hub. ⁽[³⁰](citations.md#30)⁾ Instead of UI directly referencing
+The **EventBus** is a central signal hub.⁽[³⁰](citations.md#30)⁾ Instead of UI directly referencing
 game logic and vice versa, everything communicates through the bus:
 
 ```gdscript
@@ -337,7 +337,7 @@ func deserialize(data: Dictionary) -> void:
 
 ## 4.5 Save System
 
-Using Godot's `FileAccess` with binary serialization via `store_var()`. ⁽[¹²](citations.md#12)⁾ ⁽[¹⁴](citations.md#14)⁾
+Using Godot's `FileAccess` with binary serialization via `store_var()`.⁽[¹²](citations.md#12)⁾⁽[¹⁴](citations.md#14)⁾
 
 ```gdscript
 # SaveService.gd
@@ -437,7 +437,7 @@ func _process(delta: float) -> void:
 ## 4.6 GameData - The Item and Enemy Database
 
 All static game data (item definitions, enemy stats, recipe data) lives in Resource files
-that are preloaded at startup. ⁽[⁸](citations.md#8)⁾
+that are preloaded at startup.⁽[⁸](citations.md#8)⁾
 
 ```gdscript
 # GameData.gd - autoload that holds all static definitions
@@ -512,17 +512,6 @@ Main.tscn (root scene)
 Each tab scene listens to EventBus signals and updates its own UI.
 No tab directly calls another tab. No UI directly calls game logic.
 All communication flows through `Services.events`.
-
----
-
-## Sources
-
-[8] medium.com/@sfmayke resource-based-architecture-for-godot-4 - resource architecture
-[12] gdquest.com/library/save_game_godot4 - resource-based saves
-[14] seacreaturegame.com/blog/basic-saving-loading-godot-4 - binary save system with store_var
-[30] manuelsanchezdev.com/blog/godot-singletons-to-service-architecture - service layer pattern
-[31] generalistprogrammer.com/tutorials/game-design-patterns-complete-guide - singleton vs service
-[32] themetalvortex.com/godot-4-3-developer-cheatsheet - architecture cheatsheet
 
 ---
 

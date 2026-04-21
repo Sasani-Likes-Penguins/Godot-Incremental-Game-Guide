@@ -33,13 +33,13 @@ Depth reference: Melvor Idle (depth and complexity, not art style)
 
 ## Revisions and Additions Log
 
-| Number | Date | Type | Description |
-|--------|------|------|-------------|
-| 1 | 2026-04-14 | Addition | Added Dimension 11: Graphics art creation in Affinity Designer 2 and Affinity Photo 2. Covers icons, logos, UI panels, backgrounds, and export for Godot. No generative AI. Targets developers with little artistic skill. |
-| 2 | 2026-04-14 | Rule change | Removed all em dashes from every file. |
-| 3 | 2026-04-14 | Rule change | Removed all emojis from every file. |
-| 4 | 2026-04-14 | Rule change | Converted all second-person language (you, your) to third person throughout. |
-| 5 | 2026-04-14 | Rule change | Converted all inline citations from bracket style [N] to superscript footnote style. Each citation in citations.md now has its own heading anchor for direct linking. |
+| Number | Date       | Type        | Description                                                                                                                                                                                                                |
+| ------ | ---------- | ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1      | 2026-04-14 | Addition    | Added Dimension 11: Graphics art creation in Affinity Designer 2 and Affinity Photo 2. Covers icons, logos, UI panels, backgrounds, and export for Godot. No generative AI. Targets developers with little artistic skill. |
+| 2      | 2026-04-14 | Rule change | Removed all em dashes from every file.                                                                                                                                                                                     |
+| 3      | 2026-04-14 | Rule change | Removed all emojis from every file.                                                                                                                                                                                        |
+| 4      | 2026-04-14 | Rule change | Converted all second-person language (you, your) to third person throughout.                                                                                                                                               |
+| 5      | 2026-04-14 | Rule change | Converted all inline citations from bracket style [N] to superscript footnote style. Each citation in citations.md now has its own heading anchor for direct linking.                                                      |
 
 ---
 

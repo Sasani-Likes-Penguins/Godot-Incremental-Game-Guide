@@ -10,7 +10,7 @@ the welcome-back summary screen, and balancing idle vs active rewards.
 An idle game needs a tick engine: a regular heartbeat that drives all skill actions,
 combat, and crafting. In Godot, this means using `_process(delta)` with delta accumulation
 rather than a `Timer` node, which gives more predictable results and makes offline
-simulation straightforward. ⁽[³⁹](citations.md#39)⁾
+simulation straightforward.⁽[³⁹](citations.md#39)⁾
 
 ```gdscript
 # TickEngine.gd - the heartbeat of the game
@@ -44,7 +44,7 @@ func _process(delta: float) -> void:
 
 ## 9.2 Saving Timestamps for Offline Progress
 
-The core of offline progress is a single formula: ⁽[⁴⁰](citations.md#40)⁾ ⁽[⁴¹](citations.md#41)⁾
+The core of offline progress is a single formula:⁽[⁴⁰](citations.md#40)⁾⁽[⁴¹](citations.md#41)⁾
 
 ```
 offline_gains = floor(elapsed_seconds / action_time) * rate_per_action
@@ -219,7 +219,7 @@ func _on_offline_progress(elapsed_seconds: float, summary: Dictionary) -> void:
 
 ## 9.5 Rate Display
 
-Players appreciate seeing current efficiency figures. ⁽[¹⁶](citations.md#16)⁾ Displaying rates for
+Players appreciate seeing current efficiency figures.⁽[¹⁶](citations.md#16)⁾ Displaying rates for
 active actions helps them understand their progression speed:
 
 ```gdscript
@@ -241,14 +241,14 @@ func set_action(action: ActionData) -> void:
 
 ## 9.6 Balancing Idle vs Active
 
-| System | Active Advantage | Idle Behavior |
-|--------|-----------------|---------------|
-| Gathering skills | Switching to higher-tier actions happens immediately | Runs on whatever was last selected |
-| Artisan skills | Queuing 100 crafts and switching recipes happens in real time | Runs through queue then stops |
-| Combat | Manual eating wastes less food; optimal setup vs each enemy | Auto-eat fires automatically; death risk if underprepared |
-| Farming | Multiple crop types planted in sequence | Grows while idle; does not auto-replant ⁽[²⁶](citations.md#26)⁾ |
+| System           | Active Advantage                                              | Idle Behavior                                                  |
+| ---------------- | ------------------------------------------------------------- | -------------------------------------------------------------- |
+| Gathering skills | Switching to higher-tier actions happens immediately          | Runs on whatever was last selected                             |
+| Artisan skills   | Queuing 100 crafts and switching recipes happens in real time | Runs through queue then stops                                  |
+| Combat           | Manual eating wastes less food; optimal setup vs each enemy   | Auto-eat fires automatically; death risk if underprepared      |
+| Farming          | Multiple crop types planted in sequence                       | Grows while idle; does not auto-replant⁽[²⁶](citations.md#26)⁾ |
 
-The 24-hour cap ensures players always have a reason to check in. ⁽[²⁶](citations.md#26)⁾ Without a cap,
+The 24-hour cap ensures players always have a reason to check in.⁽[²⁶](citations.md#26)⁾ Without a cap,
 players could log in once a week without feeling behind, which reduces daily engagement.
 
 ---
@@ -274,16 +274,6 @@ func _update_tab_activity() -> void:
         # Append an asterisk to active tabs as a simple indicator
         tab_container.set_tab_title(i, tab_name + " *" if is_active else tab_name)
 ```
-
----
-
-## Sources
-
-[16] apptrove.com/how-to-make-an-idle-game - rate display, engagement patterns
-[26] wiki.melvoridle.com/w/Offline_Progression - 24-hour cap, Melvor implementation
-[39] gdscript.com/solutions/godot-timing-tutorial - delta-based timing patterns
-[40] edvins.io/rebuilding-the-welcome-back-mechanic-from-idle-games - offline formula
-[41] gist.github.com/HipHopHuman game loop for idle games - total_time approach
 
 ---
 

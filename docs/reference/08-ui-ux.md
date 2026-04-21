@@ -7,7 +7,7 @@ progress bars, number formatting, notification popups, and responsive design.
 
 ## 8.1 Godot's Theme System
 
-Godot's theme works like CSS for game UI. ⁽[³⁶](citations.md#36)⁾ ⁽[³⁷](citations.md#37)⁾ A single `.theme` file is
+Godot's theme works like CSS for game UI.⁽[³⁶](citations.md#36)⁾⁽[³⁷](citations.md#37)⁾ A single `.theme` file is
 defined once, and every Control node in the scene inherits from it.
 
 ### Creating the Game Theme
@@ -19,7 +19,7 @@ defined once, and every Control node in the scene inherits from it.
 
 ### StyleBoxFlat
 
-`StyleBoxFlat` is Godot's CSS box model. ⁽[³⁶](citations.md#36)⁾ It handles background color, rounded
+`StyleBoxFlat` is Godot's CSS box model.⁽[³⁶](citations.md#36)⁾ It handles background color, rounded
 corners, border, shadows, and padding:
 
 ```gdscript
@@ -103,7 +103,7 @@ static func create_game_theme() -> Theme:
 
 ## 8.2 Main Layout with TabContainer
 
-The core UI for an idle RPG is a **TabContainer** with one tab per major system. ⁽[³⁸](citations.md#38)⁾
+The core UI for an idle RPG is a **TabContainer** with one tab per major system.⁽[³⁸](citations.md#38)⁾
 
 ```gdscript
 # MainUI.gd - root of the entire game UI
@@ -275,7 +275,7 @@ func _on_mouse_exited() -> void:
 
 ## 8.5 Number Formatting
 
-Large numbers must be formatted for readability. ⁽[¹⁶](citations.md#16)⁾
+Large numbers must be formatted for readability.⁽[¹⁶](citations.md#16)⁾
 
 ```gdscript
 # NumberFormatter.gd
@@ -402,10 +402,10 @@ func _process(delta: float) -> void:
 ## 8.8 Responsive Design
 
 - **Anchor and Margin:** Use the Anchor presets (Full Rect for full-screen panels)
-- **Containers:** Use `VBoxContainer`, `HBoxContainer`, and `GridContainer` instead of manual positioning; they arrange children automatically ⁽[³⁸](citations.md#38)⁾
+- **Containers:** Use `VBoxContainer`, `HBoxContainer`, and `GridContainer` instead of manual positioning; they arrange children automatically⁽[³⁸](citations.md#38)⁾
 - **Minimum Size:** Set custom minimum sizes on nodes to prevent UI from collapsing
 - **ScrollContainer:** Wrap long skill and recipe lists in a `ScrollContainer`
-- **Base resolution:** 1920x1080. Set in Project Settings under Display then Window. Use `canvas_items` stretch mode for consistent scaling across resolutions. ⁽[³⁶](citations.md#36)⁾
+- **Base resolution:** 1920x1080. Set in Project Settings under Display then Window. Use `canvas_items` stretch mode for consistent scaling across resolutions.⁽[³⁶](citations.md#36)⁾
 
 ```
 Project Settings -> Display -> Window:
@@ -414,15 +414,6 @@ Project Settings -> Display -> Window:
   Stretch Mode: canvas_items
   Stretch Aspect: expand
 ```
-
----
-
-## Sources
-
-[16] apptrove.com/how-to-make-an-idle-game - number display, idle game UI best practices
-[36] artofstyleframe.com/blog/godot-game-art-visual-design-guide - theme system, StyleBoxFlat, resolution
-[37] school.gdquest.com/courses all_theme_editor_areas - theme editor deep dive
-[38] school.gdquest.com/courses all_the_containers - container types overview
 
 ---
 

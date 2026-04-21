@@ -7,7 +7,7 @@ skill unlocks, and complete GDScript implementations for a gathering skill and a
 
 ## 5.1 XP System
 
-Use a RuneScape-inspired XP table, scaled for the game's intended pace. ⁽[³³](citations.md#33)⁾ ⁽[³⁴](citations.md#34)⁾
+Use a RuneScape-inspired XP table, scaled for the game's intended pace.⁽[³³](citations.md#33)⁾⁽[³⁴](citations.md#34)⁾
 
 ```gdscript
 # XPSystem.gd - static utility class for all XP calculations
@@ -338,7 +338,7 @@ func _complete_craft() -> void:
 
 ## 5.5 Mastery Bonus Queries
 
-Mastery levels on individual items provide specific bonuses. ⁽[²³](citations.md#23)⁾ Here is how to query them:
+Mastery levels on individual items provide specific bonuses.⁽[²³](citations.md#23)⁾ Here is how to query them:
 
 ```gdscript
 # MasteryBonuses.gd - helper to get mastery bonuses for skill actions
@@ -408,14 +408,6 @@ static func get_pool_bonus(skill_id: String, bonus_type: String) -> float:
 | Bronze Dagger | 1 | 12.5 | 1 Bronze Bar | 1 Bronze Dagger |
 | Bronze Sword | 1 | 25 | 2 Bronze Bars | 1 Bronze Sword |
 | Iron Dagger | 15 | 25 | 1 Iron Bar | 1 Iron Dagger |
-
----
-
-## Sources
-
-[23] wiki.melvoridle.com/w/Mastery - mastery bonus documentation
-[33] davideaversa.it/blog/gamedesign-math-rpg-level-based-progression - XP formula theory
-[34] pavcreations.com/level-systems-and-character-growth-in-rpg-games - XP curve types
 
 ---
 

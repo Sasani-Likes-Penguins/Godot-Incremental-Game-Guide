@@ -7,7 +7,7 @@ combat areas, dungeons, special attacks, Auto Eat, and offline combat simulation
 
 ## 6.1 Combat Architecture Overview
 
-Melvor's combat is tick-based, not real-time. ⁽[²⁴](citations.md#24)⁾ Every 0.6 seconds (the attack tick),
+Melvor's combat is tick-based, not real-time.⁽[²⁴](citations.md#24)⁾ Every 0.6 seconds (the attack tick),
 each combatant checks whether its attack bar is full, then attacks. This makes the math
 predictable and offline simulation trivial.
 
@@ -492,13 +492,6 @@ func _dungeon_cleared() -> void:
     current_dungeon = null
     is_in_combat = false
 ```
-
----
-
-## Sources
-
-[24] wiki.melvoridle.com/w/Combat - tick-based combat, attack mechanics, XP rates
-[25] wiki.melvoridle.com/w/Combat_Guide - progression stages, gear recommendations
 
 ---
 

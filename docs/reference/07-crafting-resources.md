@@ -315,11 +315,4 @@ Cooking recipes follow the same pattern as Smithing but output FoodData items:
 
 ---
 
-## Sources
-
-Crafting system built from Melvor wiki analysis (see Reference 03) and GDScript
-architecture patterns (see Reference 04). No additional external sources.
-
----
-
 *Back to [Combat](06-combat.md) | Next: [UI/UX](08-ui-ux.md)*
