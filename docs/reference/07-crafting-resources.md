@@ -34,7 +34,7 @@ If bronze gear needs level 1, iron gear should need level 15-20 in both Mining a
 ## 7.2 Recipe Data Resource
 
 ```gdscript
-# RecipeData.gd - defines one craftable recipe
+# RecipeData.gd -- defines one craftable recipe
 class_name RecipeData
 extends Resource
 
@@ -216,7 +216,7 @@ func deserialize(save_data: Dictionary) -> void:
 ## 7.5 Recipe UI
 
 ```gdscript
-# CraftingPanel.gd - UI for one crafting skill's recipe list
+# CraftingPanel.gd -- UI for one crafting skill's recipe list
 extends VBoxContainer
 
 @export var skill_id: String = "smithing"
@@ -290,7 +290,7 @@ This creates a critical dependency: the Cooking skill must be trained to survive
 combat areas.
 
 ```gdscript
-# FoodData.gd - extends Resource for food items
+# FoodData.gd -- extends Resource for food items
 class_name FoodData
 extends Resource
 
@@ -312,6 +312,13 @@ Cooking recipes follow the same pattern as Smithing but output FoodData items:
 | Cook Tuna | 30 | Raw Tuna | Cooked Tuna | 10 HP |
 | Cook Swordfish | 45 | Raw Swordfish | Cooked Swordfish | 14 HP |
 | Cook Shark | 80 | Raw Shark | Cooked Shark | 20 HP |
+
+---
+
+## Sources
+
+Crafting system built from Melvor wiki analysis (see Reference 03) and GDScript
+architecture patterns (see Reference 04). No additional external sources.
 
 ---
 

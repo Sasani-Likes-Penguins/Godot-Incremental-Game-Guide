@@ -7,10 +7,10 @@ skill unlocks, and complete GDScript implementations for a gathering skill and a
 
 ## 5.1 XP System
 
-Use a RuneScape-inspired XP table, scaled for the game's intended pace.⁽[³³](citations.md#33)⁾⁽[³⁴](citations.md#34)⁾
+Use a RuneScape-inspired XP table, scaled for the game's intended pace. ⁽[³³](citations.md#33)⁾ ⁽[³⁴](citations.md#34)⁾
 
 ```gdscript
-# XPSystem.gd - static utility class for all XP calculations
+# XPSystem.gd -- static utility class for all XP calculations
 class_name XPSystem
 
 # Cached XP table to avoid recalculating every frame
@@ -32,7 +32,7 @@ static func _ensure_table() -> void:
         running_total += floor(n + 300.0 * pow(2.0, float(n) / 7.0))
         _xp_table[n] = int(floor(running_total / 4.0))
 
-    # Mastery table - gentler, designed for per-item grind
+    # Mastery table -- gentler, designed for per-item grind
     # Uses a simpler polynomial: base * level^1.2
     _mastery_table.resize(100)
     _mastery_table[0] = 0
@@ -77,7 +77,7 @@ Quick reference for approximate XP per level:
 
 | Level | XP to Reach | XP per Level |
 |-------|------------|--------------|
-| 1 | 0 | - |
+| 1 | 0 | -- |
 | 10 | 1,154 | ~115 |
 | 20 | 4,470 | ~330 |
 | 30 | 13,363 | ~890 |
@@ -91,7 +91,7 @@ Quick reference for approximate XP per level:
 ## 5.2 Skill Data Resource
 
 ```gdscript
-# SkillData.gd - defines a skill's static properties
+# SkillData.gd -- defines a skill's static properties
 class_name SkillData
 extends Resource
 
@@ -109,7 +109,7 @@ extends Resource
 ```
 
 ```gdscript
-# ActionData.gd - one specific action within a skill
+# ActionData.gd -- one specific action within a skill
 # For example, "Chop Oak Trees" is an action in Woodcutting
 class_name ActionData
 extends Resource
@@ -134,7 +134,7 @@ extends Resource
 ```
 
 ```gdscript
-# LootEntry.gd - one entry in a loot table
+# LootEntry.gd -- one entry in a loot table
 class_name LootEntry
 extends Resource
 
@@ -338,10 +338,10 @@ func _complete_craft() -> void:
 
 ## 5.5 Mastery Bonus Queries
 
-Mastery levels on individual items provide specific bonuses.⁽[²³](citations.md#23)⁾ Here is how to query them:
+Mastery levels on individual items provide specific bonuses. ⁽[²³](citations.md#23)⁾ Here is how to query them:
 
 ```gdscript
-# MasteryBonuses.gd - helper to get mastery bonuses for skill actions
+# MasteryBonuses.gd -- helper to get mastery bonuses for skill actions
 class_name MasteryBonuses
 
 # Returns action time multiplier based on mastery level (0.85 to 1.0)
@@ -408,6 +408,14 @@ static func get_pool_bonus(skill_id: String, bonus_type: String) -> float:
 | Bronze Dagger | 1 | 12.5 | 1 Bronze Bar | 1 Bronze Dagger |
 | Bronze Sword | 1 | 25 | 2 Bronze Bars | 1 Bronze Sword |
 | Iron Dagger | 15 | 25 | 1 Iron Bar | 1 Iron Dagger |
+
+---
+
+## Sources
+
+[23] wiki.melvoridle.com/w/Mastery -- mastery bonus documentation
+[33] davideaversa.it/blog/gamedesign-math-rpg-level-based-progression -- XP formula theory
+[34] pavcreations.com/level-systems-and-character-growth-in-rpg-games -- XP curve types
 
 ---
 

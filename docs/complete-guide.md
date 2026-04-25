@@ -48,7 +48,7 @@ and significant UI improvements over earlier 4.x versions. ⁽[²](citations.md#
 ### Install (5 minutes)
 
 1. Go to [godotengine.org/download](https://godotengine.org/download/)
-2. Download **Godot Engine Standard** (not .NET) for the target OS⁽[¹](citations.md#1)⁾
+2. Download **Godot Engine Standard** (not .NET) for the target OS ⁽[¹](citations.md#1)⁾
 3. Extract the ZIP; it is a single executable, no installer needed
 4. Run it
 
@@ -62,11 +62,11 @@ and significant UI improvements over earlier 4.x versions. ⁽[²](citations.md#
 ### The Editor at a Glance
 
 ```
-Scene Panel (left)    - the node tree for the current scene
-Viewport (center)     - visual scene editor
-Inspector (right)     - properties of the selected node
-FileSystem (bottom-left) - project files
-Output (bottom)       - print statements and errors
+Scene Panel (left)    -- the node tree for the current scene
+Viewport (center)     -- visual scene editor
+Inspector (right)     -- properties of the selected node
+FileSystem (bottom-left) -- project files
+Output (bottom)       -- print statements and errors
 ```
 
 ### GDScript in 2 Minutes
@@ -94,9 +94,9 @@ func add_xp(amount: int) -> void:  # custom function
 ## 3. Understanding Incremental Games
 
 An incremental game is built on one insight: the loop. A player takes an action, receives
-a reward, spends the reward to act faster, and repeats.⁽[¹⁵](citations.md#15)⁾
+a reward, spends the reward to act faster, and repeats. ⁽[¹⁵](citations.md#15)⁾
 
-For a Melvor-style game, multiple interlocking loops are needed:⁽[¹⁷](citations.md#17)⁾
+For a Melvor-style game, multiple interlocking loops are needed: ⁽[¹⁷](citations.md#17)⁾
 
 - Woodcutting produces Logs, used for Firemaking XP or sold for gold
 - Mining produces Ore, used in Smithing to create equipment for Combat
@@ -106,11 +106,11 @@ For a Melvor-style game, multiple interlocking loops are needed:⁽[¹⁷](citat
 **Idle vs Active:** Active play should be more efficient than idle play, but idle play
 should still feel meaningful. If progress only happens when the player is at the screen,
 burnout follows. If idle play gives identical results to active play, active play loses
-purpose.⁽[¹⁶](citations.md#16)⁾
+purpose. ⁽[¹⁶](citations.md#16)⁾
 
 **Offline progress:** Save a timestamp when the player leaves. On return, simulate
 everything that would have happened. Show a summary. Make the player feel they accomplished
-something even while away.⁽[⁴⁰](citations.md#40)⁾
+something even while away. ⁽[⁴⁰](citations.md#40)⁾
 
 **Full reference:** [02: Incremental Design](reference/02-incremental-design.md)
 
@@ -123,7 +123,7 @@ Melvor Idle is an idle RPG inspired by RuneScape. Its depth comes from three des
 ### Two Progression Tracks Per Skill
 
 Every non-combat skill has skill XP (raises skill level, unlocks new content) AND per-item
-mastery (raises mastery on specific items, gives bonuses for that item).⁽[²³](citations.md#23)⁾
+mastery (raises mastery on specific items, gives bonuses for that item). ⁽[²³](citations.md#23)⁾
 
 This means a player can reach level 99 Woodcutting and still have meaningful progression
 by raising mastery from 1 to 99 on every tree type.
@@ -139,7 +139,7 @@ shallower.
 
 "Progression in Melvor Idle primarily revolves around combat; while there is of course
 progression in all of the non-combat skills, that progression all serves to make you
-better at combat."⁽[²⁵](citations.md#25)⁾
+better at combat." ⁽[²⁵](citations.md#25)⁾
 
 This gives the game a spine. Every non-combat skill exists to make combat more effective.
 
@@ -151,7 +151,7 @@ This gives the game a spine. Every non-combat skill exists to make combat more e
 
 A Melvor-style game has many systems that must communicate. Without a clear structure,
 the code becomes unmaintainable. The recommended pattern uses one autoload as a central
-service registry.⁽[³⁰](citations.md#30)⁾
+service registry. ⁽[³⁰](citations.md#30)⁾
 
 ### The Service Layer
 
@@ -221,10 +221,10 @@ extends Resource
 ### The XP Table
 
 Use a RuneScape-style XP table. It creates the right pacing: fast early levels, a steep
-wall at 90+, and maximum satisfaction when level 99 is reached.⁽[³³](citations.md#33)⁾
+wall at 90+, and maximum satisfaction when level 99 is reached. ⁽[³³](citations.md#33)⁾
 
 ```gdscript
-# XPSystem.gd - static utility
+# XPSystem.gd -- static utility
 class_name XPSystem
 
 static var _xp_table: Array = []
@@ -377,12 +377,12 @@ produces output until the queue is empty or ingredients run out.
 ### Layout: TabContainer
 
 The entire game UI is one `TabContainer` with 5-6 tabs:
-Skills, Combat, Crafting, Bank, Shop, Settings⁽[³⁸](citations.md#38)⁾
+Skills, Combat, Crafting, Bank, Shop, Settings ⁽[³⁸](citations.md#38)⁾
 
 ### Custom Theme
 
 Create one `.theme` file with `StyleBoxFlat` resources for all buttons, panels,
-and progress bars. Apply to the root Control node and everything inherits it.⁽[³⁶](citations.md#36)⁾
+and progress bars. Apply to the root Control node and everything inherits it. ⁽[³⁶](citations.md#36)⁾
 
 ```gdscript
 var panel_bg = StyleBoxFlat.new()
@@ -394,7 +394,7 @@ theme.set_stylebox("panel", "Panel", panel_bg)
 
 ### Number Formatting
 
-Large numbers must always be formatted for readability:⁽[¹⁶](citations.md#16)⁾
+Large numbers must always be formatted for readability: ⁽[¹⁶](citations.md#16)⁾
 
 ```gdscript
 static func format(value: float) -> String:
@@ -449,7 +449,7 @@ if elapsed > 5.0:
     # Show welcome-back summary screen
 ```
 
-The formula:⁽[⁴⁰](citations.md#40)⁾
+The formula: ⁽[⁴⁰](citations.md#40)⁾
 
 ```
 offline_gains = floor(elapsed / action_time) * rate_per_action
@@ -481,7 +481,7 @@ git commit -m "feat: add woodcutting skill with oak trees"
 git push
 ```
 
-Keep commits small and messages descriptive. One feature per commit.⁽[⁴³](citations.md#43)⁾
+Keep commits small and messages descriptive. One feature per commit. ⁽[⁴³](citations.md#43)⁾
 
 **Full reference:** [10: GitHub Workflow](reference/10-github-workflow.md)
 
@@ -491,10 +491,10 @@ Keep commits small and messages descriptive. One feature per commit.⁽[⁴³](c
 
 ### Icons (Affinity Designer 2)
 
-- Document size: 64x64 px, transparent background⁽[⁴⁶](citations.md#46)⁾
+- Document size: 64x64 px, transparent background ⁽[⁴⁶](citations.md#46)⁾
 - Enable: Snap to Pixels and Pixel Preview (View menu)
 - Method: combine geometric shapes using Boolean operations (Add, Subtract, Intersect)
-- Color strategy: Global Colors for the palette; change once and it updates everywhere⁽[⁴⁹](citations.md#49)⁾
+- Color strategy: Global Colors for the palette; change once and it updates everywhere ⁽[⁴⁹](citations.md#49)⁾
 - Export: Export Persona, slice each icon, PNG format
 
 ### Shape Assembly: Axe Icon
@@ -508,7 +508,7 @@ Keep commits small and messages descriptive. One feature per commit.⁽[⁴³](c
 
 ### Backgrounds (Affinity Photo 2)
 
-1. Find a free stock photo (pexels.com, unsplash.com)⁽[⁴⁸](citations.md#48)⁾
+1. Find a free stock photo (pexels.com, unsplash.com) ⁽[⁴⁸](citations.md#48)⁾
 2. Open in Affinity Photo 2
 3. Add HSL adjustment layer and reduce saturation to -40
 4. Add Curves layer to shift color channels toward the game's palette
@@ -618,9 +618,27 @@ Once the core loop is working, depth comes from adding layers to each system.
 
 ## References
 
+[1] godotengine.org/download
+[2] github.com/godotengine/godot/releases
+[15] en.wikipedia.org/wiki/Incremental_game
+[16] apptrove.com/how-to-make-an-idle-game
+[17] medium.com/tindalos-games/idle-vs-incremental-vs-tycoon
+[23] wiki.melvoridle.com/w/Mastery
+[24] wiki.melvoridle.com/w/Combat
+[25] wiki.melvoridle.com/w/Combat_Guide
+[30] manuelsanchezdev.com/blog/godot-singletons-to-service-architecture
+[33] davideaversa.it/blog/gamedesign-math-rpg-level-based-progression
+[36] artofstyleframe.com/blog/godot-game-art-visual-design-guide
+[38] school.gdquest.com/courses all_the_containers
+[40] edvins.io/rebuilding-the-welcome-back-mechanic-from-idle-games
+[43] anchorpoint.app/blog/git-version-control-for-godot
+[46] design.tutsplus.com/tutorials/how-to-create-an-icon-in-affinity-designer
+[48] design.tutsplus.com/tutorials/affinity-photo-for-beginners
+[49] pixelbuddha.net/journal/tutorials/icon-set-in-affinity-designer
+
 All sources with full details in [docs/citations.md](citations.md)
 
 ---
 
-Guide version 1.0.1 - April 2026
+Guide version 1.0.1 -- April 2026
 See [CHANGELOG.md](../CHANGELOG.md) for revision history.

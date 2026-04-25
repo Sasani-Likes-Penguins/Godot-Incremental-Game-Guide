@@ -8,25 +8,25 @@ Designed for developers with little artistic skill.
 
 ## 11.1 The Tools
 
-**Affinity Designer 2** (one-time purchase) - vector graphics⁽[⁴⁶](citations.md#46)⁾⁽[⁵¹](citations.md#51)⁾
+**Affinity Designer 2** (one-time purchase) -- vector graphics ⁽[⁴⁶](citations.md#46)⁾ ⁽[⁵¹](citations.md#51)⁾
 
 - Best for: icons, logos, UI frames, buttons, progress bars, borders
 - Key advantage: shapes scale infinitely with zero quality loss
 
-**Affinity Photo 2** (one-time purchase) - raster and photo editing⁽[⁴⁸](citations.md#48)⁾
+**Affinity Photo 2** (one-time purchase) -- raster and photo editing ⁽[⁴⁸](citations.md#48)⁾
 
 - Best for: backgrounds, textures, photo manipulation, atmospheric effects
 - Key advantage: rich texture tools, adjustment layers, blending modes
 
 The core insight for non-artists: drawing skill is not required to make effective game art.
 What is required is composition skill: combining shapes, colors, and textures that already
-exist. Every technique in this section uses only geometric shapes and reference images.⁽[⁴⁹](citations.md#49)⁾
+exist. Every technique in this section uses only geometric shapes and reference images. ⁽[⁴⁹](citations.md#49)⁾
 
 ---
 
 ## 11.2 Affinity Designer 2 Interface
 
-Affinity Designer 2 has three **Personas** (workspaces):⁽[⁵¹](citations.md#51)⁾
+Affinity Designer 2 has three **Personas** (workspaces): ⁽[⁵¹](citations.md#51)⁾
 
 | Persona | Use |
 |---------|-----|
@@ -49,7 +49,7 @@ unmanageable quickly in any project with more than a dozen elements.
 
 ## 11.3 Setting Up an Icon Document
 
-Game icons work best at 64x64 pixels (or 32x32 for small icons):⁽[⁴⁶](citations.md#46)⁾
+Game icons work best at 64x64 pixels (or 32x32 for small icons): ⁽[⁴⁶](citations.md#46)⁾
 
 1. File then New
 2. Set: Width 64 px, Height 64 px, Resolution 72 DPI, Transparent background enabled
@@ -57,14 +57,14 @@ Game icons work best at 64x64 pixels (or 32x32 for small icons):⁽[⁴⁶](cita
 4. Enable pixel preview: View then View Mode then Pixel Preview
 
 Pixel snapping is critical. Vector shapes that sit between pixel boundaries look blurry
-when exported as PNG. Snapping forces every node to land on a whole pixel.⁽[⁴⁹](citations.md#49)⁾
+when exported as PNG. Snapping forces every node to land on a whole pixel. ⁽[⁴⁹](citations.md#49)⁾
 
 ---
 
 ## 11.4 Icon Design: Shape Assembly
 
 The shape assembly method lets developers create recognizable icons without drawing skill.
-Every icon is built by combining and modifying basic geometric shapes.⁽[⁴⁹](citations.md#49)⁾
+Every icon is built by combining and modifying basic geometric shapes. ⁽[⁴⁹](citations.md#49)⁾
 
 ### Example: Axe Icon for Woodcutting
 
@@ -101,7 +101,7 @@ Step 6: Group and export
   - Name the group "woodcutting_icon"
 ```
 
-### Boolean Operations Reference⁽[⁴⁹](citations.md#49)⁾
+### Boolean Operations Reference ⁽[⁴⁹](citations.md#49)⁾
 
 | Operation | Result |
 |-----------|--------|
@@ -120,7 +120,7 @@ to get a cross shape.
 ## 11.5 Skill Icon Color Palette
 
 Using consistent colors across all icons makes the skill set feel cohesive.
-Define these as **Global Colors** in Affinity's Swatches panel:⁽[⁴⁹](citations.md#49)⁾
+Define these as **Global Colors** in Affinity's Swatches panel: ⁽[⁴⁹](citations.md#49)⁾
 
 | Skill | Background Color | Primary Shape |
 |-------|----------------|---------------|
@@ -133,7 +133,7 @@ Define these as **Global Colors** in Affinity's Swatches panel:⁽[⁴⁹](citat
 | Crafting | Purple (#6A1B9A) | Needle and thread |
 | Combat | Deep red (#B71C1C) | Sword or shield |
 
-### Using Symbols for Consistent Icon Backgrounds⁽[⁴⁷](citations.md#47)⁾
+### Using Symbols for Consistent Icon Backgrounds ⁽[⁴⁷](citations.md#47)⁾
 
 1. Create a 64x64 rounded rectangle (corner radius 8px) as the background shape
 2. Layer then New Symbol
@@ -184,7 +184,7 @@ without needing any external images.
 
 ## 11.7 Logo Design for Non-Artists
 
-### Method: Geometric Badge Logo⁽[⁴⁷](citations.md#47)⁾
+### Method: Geometric Badge Logo ⁽[⁴⁷](citations.md#47)⁾
 
 ```
 Step 1: Create a shield or hexagon shape
@@ -223,7 +223,7 @@ Step 6: Export at multiple sizes
 ## 11.8 Background Art with Affinity Photo 2
 
 Backgrounds are the most accessible art to create convincingly. Free stock photos
-(Pexels, Unsplash, Pixabay) can be transformed with adjustment layers:⁽[⁴⁸](citations.md#48)⁾⁽[⁵⁰](citations.md#50)⁾
+(Pexels, Unsplash, Pixabay) can be transformed with adjustment layers: ⁽[⁴⁸](citations.md#48)⁾ ⁽[⁵⁰](citations.md#50)⁾
 
 ```
 Step 1: Find a base image
@@ -259,7 +259,7 @@ Step 7: Export
   - 400x300 px for skill panel backgrounds
 ```
 
-### Creating Tileable Textures⁽[⁵²](citations.md#52)⁾
+### Creating Tileable Textures ⁽[⁵²](citations.md#52)⁾
 
 1. Open any texture photo in Affinity Photo 2
 2. Filters then Distort then Offset: set to half the image width and half the height
@@ -272,7 +272,7 @@ Step 7: Export
 
 ## 11.9 Exporting Assets for Godot
 
-Godot prefers **PNG format** for all UI assets.⁽[⁵³](citations.md#53)⁾
+Godot prefers **PNG format** for all UI assets. ⁽[⁵³](citations.md#53)⁾
 
 ### Using the Export Persona in Affinity Designer 2
 
@@ -305,7 +305,7 @@ bg_forest.png
 
 ### SVG Caveat
 
-Godot's SVG support uses NanoSVG, which has significant limitations.⁽[⁵⁴](citations.md#54)⁾
+Godot's SVG support uses NanoSVG, which has significant limitations. ⁽[⁵⁴](citations.md#54)⁾
 PNG export from Affinity Designer is always recommended for icons and UI elements.
 SVG may be used for simple decorative shapes but complex paths often render incorrectly
 in Godot's NanoSVG parser.
@@ -329,6 +329,20 @@ Recommended workflow: download game-icons.net SVGs, open in Affinity Designer, a
 the game's color palette using Global Colors, and export at 64x64 px. A professional
 icon set that matches the game's visual style can be produced in under an hour with
 zero original drawing required.
+
+---
+
+## Sources
+
+[46] design.tutsplus.com/tutorials/how-to-create-an-icon-in-affinity-designer -- icon workflow
+[47] skillshare.com/en/blog/affinity-designer-beginners-guide -- tools overview, Export Persona
+[48] design.tutsplus.com/tutorials/affinity-photo-for-beginners -- Affinity Photo beginner guide
+[49] pixelbuddha.net/journal/tutorials/icon-set-in-affinity-designer -- icon set creation workflow
+[50] frankentoonstudio.com/design-school/using-textures-in-affinity-designer -- texture techniques
+[51] design.tutsplus.com/tutorials/affinity-designer-2-get-to-know-the-interface -- personas, interface
+[52] duitdesign.com/how-to-use-affinity-designer-to-produce-smooth-textures -- seamless textures
+[53] docs.godotengine.org importing_images -- supported formats, import settings
+[54] github.com/godotengine/godot/issues/16180 -- SVG limitations in Godot
 
 ---
 

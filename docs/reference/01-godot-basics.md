@@ -7,7 +7,7 @@ signals, autoloads, and first project setup.
 
 ## 1.1 Installing Godot 4.6.2
 
-Godot is free, open-source, and requires no installation. It runs as a single executable.⁽[¹](citations.md#1)⁾
+Godot is free, open-source, and requires no installation. It runs as a single executable. ⁽[¹](citations.md#1)⁾
 
 ### Steps
 
@@ -18,13 +18,13 @@ Godot is free, open-source, and requires no installation. It runs as a single ex
 
 Godot 4.6.2 is the current latest stable release as of April 2026. It includes Jolt
 Physics as the default physics engine and a new modern UI theme. All code in this guide
-targets 4.6.x.⁽[²](citations.md#2)⁾
+targets 4.6.x. ⁽[²](citations.md#2)⁾
 
 ---
 
 ## 1.2 The Project Manager
 
-When Godot opens, the **Project Manager** appears as a hub for all projects.⁽[³](citations.md#3)⁾
+When Godot opens, the **Project Manager** appears as a hub for all projects. ⁽[³](citations.md#3)⁾
 
 - **New Project** button (top-right): creates a blank project in a chosen folder
 - **Local Projects** tab: lists all projects on the machine
@@ -41,7 +41,7 @@ When Godot opens, the **Project Manager** appears as a hub for all projects.⁽[
 
 ## 1.3 The Editor Interface
 
-The Godot editor has five main areas:⁽[³](citations.md#3)⁾
+The Godot editor has five main areas: ⁽[³](citations.md#3)⁾
 
 ```
 +-----------------------------------------------------------+
@@ -72,7 +72,7 @@ The Godot editor has five main areas:⁽[³](citations.md#3)⁾
 
 ## 1.4 Nodes and Scenes
 
-Godot is built entirely on **nodes** and **scenes**.⁽[⁴](citations.md#4)⁾⁽[⁵](citations.md#5)⁾
+Godot is built entirely on **nodes** and **scenes**. ⁽[⁴](citations.md#4)⁾ ⁽[⁵](citations.md#5)⁾
 
 ### What is a Node?
 
@@ -88,7 +88,7 @@ Each node type does one specific thing. Complexity comes from combining them.
 
 ### What is a Scene?
 
-A **scene** is a saved collection of nodes arranged in a tree (parent and children).⁽[⁴](citations.md#4)⁾
+A **scene** is a saved collection of nodes arranged in a tree (parent and children). ⁽[⁴](citations.md#4)⁾
 
 Example scene tree for a Skill Panel:
 
@@ -113,7 +113,7 @@ double-clicking in the FileSystem panel.
 
 ## 1.5 GDScript
 
-GDScript is Godot's built-in language, similar in syntax to Python.⁽[⁴](citations.md#4)⁾
+GDScript is Godot's built-in language, similar in syntax to Python. ⁽[⁴](citations.md#4)⁾
 
 ### Attaching a Script to a Node
 
@@ -214,7 +214,7 @@ func print_first_10_levels() -> void:
 func array_examples() -> void:
     var items = ["Logs", "Oak Logs", "Maple Logs"]
 
-    print(items[0])            # "Logs" - index starts at 0
+    print(items[0])            # "Logs" -- index starts at 0
     items.append("Yew Logs")   # add to end
     items.pop_back()           # remove from end
     print(items.size())        # number of items
@@ -244,7 +244,7 @@ func dictionary_examples() -> void:
 
 ## 1.6 Signals
 
-Signals are Godot's event system.⁽[⁴](citations.md#4)⁾ Instead of nodes directly calling each
+Signals are Godot's event system. ⁽[⁴](citations.md#4)⁾ Instead of nodes directly calling each
 other's functions (tight coupling), nodes emit signals that other nodes can listen to.
 The model is: "When X happens, notify everyone who cares."
 
@@ -271,7 +271,7 @@ extends PanelContainer
 
 func _ready() -> void:
     # Connect to the SkillManager signal
-    # SkillManager is an Autoload (globally accessible - see Section 1.7)
+    # SkillManager is an Autoload (globally accessible -- see Section 1.7)
     SkillManager.level_up.connect(_on_level_up)
     SkillManager.xp_gained.connect(_on_xp_gained)
 
@@ -291,7 +291,7 @@ in the Inspector. For beginners, editor connections work well for UI buttons.
 ## 1.7 Autoloads (Singletons)
 
 An **Autoload** is a script that loads once when the game starts and stays active for the
-entire session, accessible from any other script by name.⁽[⁶](citations.md#6)⁾⁽[⁷](citations.md#7)⁾
+entire session, accessible from any other script by name. ⁽[⁶](citations.md#6)⁾ ⁽[⁷](citations.md#7)⁾
 
 Use autoloads for global systems that every part of the game needs:
 
@@ -311,7 +311,7 @@ Use autoloads for global systems that every part of the game needs:
 
 Any script can now call `SkillManager.add_xp("Woodcutting", 10)` without needing a reference.
 
-### Autoload Best Practices⁽[⁶](citations.md#6)⁾
+### Autoload Best Practices ⁽[⁶](citations.md#6)⁾
 
 - Use autoloads for global, singular systems (save, skills, inventory).
 - Do not use autoloads for scene-specific UI; put that in the scene itself.
@@ -323,7 +323,7 @@ Any script can now call `SkillManager.add_xp("Woodcutting", 10)` without needing
 ## 1.8 Resources as Data Objects
 
 A `Resource` in Godot is a data container that can be saved to disk, shared between nodes,
-and referenced multiple times.⁽[⁸](citations.md#8)⁾
+and referenced multiple times. ⁽[⁸](citations.md#8)⁾
 
 For an idle game, Resources work well for defining:
 
@@ -333,7 +333,7 @@ For an idle game, Resources work well for defining:
 - `RecipeData`: ingredients, output, XP reward
 
 ```gdscript
-# ItemData.gd - a custom Resource class for items
+# ItemData.gd -- a custom Resource class for items
 class_name ItemData
 extends Resource
 
@@ -362,7 +362,7 @@ var item = ResourceLoader.load("res://data/items/" + item_id + ".tres")
 
 ## 1.9 Project Folder Structure
 
-Recommended structure for an idle game:⁽[⁹](citations.md#9)⁾
+Recommended structure for an idle game: ⁽[⁹](citations.md#9)⁾
 
 ```
 MyIdleGame/
@@ -409,6 +409,20 @@ MyIdleGame/
 
 **Play Scene** is the most frequently used during development; it is faster than running
 the whole game every time a change is made.
+
+---
+
+## Sources
+
+[1] godotengine.org/download -- official download page
+[2] github.com/godotengine/godot/releases -- version 4.6.2 confirmed latest stable
+[3] gamedevacademy.org/godot-4-game-tutorial -- editor interface overview
+[4] gotut.net/scenes-nodes-and-scripts-in-godot-4 -- nodes, scenes, scripts fundamentals
+[5] gdquest.com/library/first_3d_game_godot4 -- GDScript type hints and best practices
+[6] school.gdquest.com/glossary/singleton -- autoload/singleton patterns and anti-patterns
+[7] gd-agentic-skills autoload-architecture.md -- expert autoload rules
+[8] medium.com/@sfmayke resource-based-architecture-for-godot-4 -- resource architecture
+[9] generalistprogrammer.com/tutorials/godot-4-complete-tutorial -- project structure guidance
 
 ---
 

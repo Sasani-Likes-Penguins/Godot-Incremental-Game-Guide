@@ -7,7 +7,7 @@ combat areas, dungeons, special attacks, Auto Eat, and offline combat simulation
 
 ## 6.1 Combat Architecture Overview
 
-Melvor's combat is tick-based, not real-time.⁽[²⁴](citations.md#24)⁾ Every 0.6 seconds (the attack tick),
+Melvor's combat is tick-based, not real-time. ⁽[²⁴](citations.md#24)⁾ Every 0.6 seconds (the attack tick),
 each combatant checks whether its attack bar is full, then attacks. This makes the math
 predictable and offline simulation trivial.
 
@@ -27,7 +27,7 @@ Combat Loop (runs every tick = 0.6 seconds):
 ## 6.2 Combat Stats and Formulas
 
 ```gdscript
-# CombatStats.gd - calculates all derived combat stats
+# CombatStats.gd -- calculates all derived combat stats
 class_name CombatStats
 
 # --- ACCURACY (chance to hit) ---
@@ -75,7 +75,7 @@ static func roll_damage(max_hit: int, hit_chance: float, crit_chance: float = 0.
 ## 6.3 Equipment System
 
 ```gdscript
-# EquipmentData.gd - defines a piece of equipment
+# EquipmentData.gd -- defines a piece of equipment
 class_name EquipmentData
 extends Resource
 
@@ -109,7 +109,7 @@ enum Slot { HELMET, BODY, LEGS, GLOVES, BOOTS, WEAPON, SHIELD, AMMO, RING, AMULE
 ```
 
 ```gdscript
-# EquipmentManager.gd - manages equipped items
+# EquipmentManager.gd -- manages equipped items
 class_name EquipmentManager
 
 var _equipped: Dictionary = {}
@@ -492,6 +492,13 @@ func _dungeon_cleared() -> void:
     current_dungeon = null
     is_in_combat = false
 ```
+
+---
+
+## Sources
+
+[24] wiki.melvoridle.com/w/Combat -- tick-based combat, attack mechanics, XP rates
+[25] wiki.melvoridle.com/w/Combat_Guide -- progression stages, gear recommendations
 
 ---
 
